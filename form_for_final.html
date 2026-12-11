@@ -1,0 +1,125 @@
+<!--Forum Page-->
+<!--Nathan Schembs 12-2-26-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Sheet</title>
+    <link rel="stylesheet" href='final.css'>
+</head>
+<body>
+    <div class = "container_form"><!--I needed a special container for the form so it looks better, this puts it all in the center-->
+    <nav>
+        <ul>
+            <li><a href="final.html">Home</a></li> 
+            <li><a href="info.html">More Info</a></li> 
+            <li><a href="form_for_final.html">Form</a></li>
+            <li><a href="flip_card.html">My Card</a></li>   
+       
+        </ul>
+    </nav>
+        <header>
+            <img src="imgs/icons8-computer-ram-100.png" alt="Hand Drawn Ram"><!--this is the img at the top of the page-->
+            <h2>Contact Us</h2>
+            <p>We would love to hear from you! Please fill out the form below.</p>
+        </header>
+
+        <main>
+            <form action = "https://webdevbasics.net/scripts/demo.php" method="post"><!-- not sure it was here when we made it in class-->
+                <div class="form-group"><!--this puts everthing for one input in its own section-->
+                    <label for ='firstName'>First Name</label><!--this is the name of the text above the input-->
+                    <input type ='text' id ='firstName' name='firstName' maxlength="30" required> <!--the text is the kind of input, the id is how to computer sees it, the name is how we see it and the maxlength is the amount of characters they can use-->
+                </div>
+
+                <div class="form-group">
+                    <label for ='lastName'>Last Name</label>
+                    <input type ='text' id ='lastName' name='lastName' maxlength="30" required>
+                </div>
+                
+
+                <div class="form-group">
+                    <label for ='phone'>Phone Number</label>
+                    <input type ='tel' id ='phone' name='phone' maxlength="30" placeholder="123-456-7890" required>
+                </div>
+
+                <div>
+                <label for="birthday">Birthday:</label>
+                <input type="date" id="birthday" name="birthday">
+                </div>
+
+                <div class="form-group">
+
+                    <label>Which RAM seemed the most interesting to you?</label>
+
+                    <div class="contact-options"><!--this is the same as before just with different styling-->
+                        <div class ="radio-option">
+                            <input type="radio" id="DDR1" name="ramPreference" value="DDR1" required>
+                            <label  for="DDR1">DDR1</label>
+                        </div>
+
+                        <div class ="radio-option">
+                            <input type="radio" id="DDR2" name="ramPreference" value="DDR2" required>
+                            <label  for="DDR2">DDR2</label>
+                        </div>
+
+                        <div class ="radio-option">
+                            <input type="radio" id="DDR3" name="ramPreference" value="DDR3" required>
+                            <label  for="DDR3">DDR3</label>
+                        </div>
+
+                        <div class ="radio-option">
+                            <input type="radio" id="DDR4" name="ramPreference" value="DDR4" required>
+                            <label  for="DDR4">DDR4</label>
+                        </div>
+                        <div class ="radio-option">
+                            <input type="radio" id="DDR5" name="ramPreference" value="DDR5" required>
+                            <label  for="DDR5">DDR5</label>&nbsp;
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="form-group">
+                    <p>which have you heard of before this page?</p>
+                    
+                    <input type="checkbox" id="CheckDDR1" name="DDR1" value="DDR1">
+                    <label for="CheckDDR1"> DDR1</label><br>
+
+                    <input type="checkbox" id="CheckDDR2" name="DDR2" value="DDR2">
+                    <label for="CheckDDR2"> DDR2</label><br>
+
+                    <input type="checkbox" id="CheckDDR3" name="DDR3" value="DDR3">
+                    <label for="CheckDDR3">DDR3</label>
+
+                    <input type="checkbox" id="CheckDDR4" name="DDR4" value="DDR4">
+                    <label for="CheckDDR4"> DDR4</label><br>
+
+                    <input type="checkbox" id="CheckDDR5" name="DDR5" value="DDR5">
+                    <label for="CheckDDR5">DDR5</label>&nbsp;
+                </div>
+
+                <div>
+                    <label>What is something you learned?</label><br>
+                    <textarea></textarea><br>&nbsp;
+                </div>
+
+
+                <div class="form-group">
+                    <button type="reset">Reset</button><!--this is the reset button it resets the form-->
+                </div>
+                <div class="form-group">
+                    <button type="submit">Submit</button><!--this is the submit button it submits the form-->
+                </div>
+                <br>
+                <a href="mailto:nathanschembs04@gmail.com">Email Me Here</a>
+
+            </form>
+        </main>
+
+        <footer>
+            <p>&copy;Nathan Schembs 2026. All rights reserved</p>
+        </footer>
+    </div>
+</body>
+</html>

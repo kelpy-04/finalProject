@@ -1,0 +1,40 @@
+<!-- Nathan Schembs 12/9/2026  Digital Mobile/Desktop Card-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Flip Card</title>
+  <script src="jsForPhone.js" defer></script> <!-- needed because we have links on our card. No links, no js needed-->
+  <link href="final.css" rel="stylesheet"/>
+  
+</head>
+<body>
+  <nav>
+      <ul>
+          <li><a href="final.html">Home</a></li> 
+          <li><a href="info.html">More Info</a></li> 
+          <li><a href="form_for_final.html">Form</a></li>  
+          <li><a href="flip_card.html">My Card</a></li>
+        </ul>
+  </nav>
+
+  <article class="flip-card" id="card"><!--This is the container that holds the business card -->
+
+    <section class="card-side front"><!--This is the container that holds the front of the business card -->
+      <div class="content"><!--This is the container that holds the info on the front of the business card -->
+        <h2>Nathan Schembs</h2><!--This is the header on the front of the business card -->
+        <p>Helping you build a website.</p>
+      </div><!--closing content div-->
+    </section>
+
+    <section class="card-side back"><!--This is the container that holds the back of the business card -->
+      <div class="content"><!--This is the container that holds the info on the back of the business card -->
+        <h2>Contact Me</h2><!--This is the header on the back of the business card.-->
+        <p>Feel free to reach me anytime.</p>
+        <a href="mailto:someone@example.com">Email Me</a>
+      </div>
+    </section>
+  </article>
+</body>
+</html>
