@@ -156,7 +156,7 @@ footer{/*this is the container for the footer and makes it look nice*/
 
   .front {
     background-size: 100vh; /* Shows more of the image so you fill the space*/
-    background-image: url(imgs/card_backing.avif); /* Add your front image here */
+    background-image: url(imgs/card_background.png); /* Add your front image here */
     background-size: 100%;/*Might need to add background position, background size here*/
 }
   .back {
