@@ -156,12 +156,12 @@ footer{/*this is the container for the footer and makes it look nice*/
 
   .front {
     background-size: 100vh; /* Shows more of the image so you fill the space*/
-    background-image: url(imgs/card_background.png); /* Add your front image here */
+    background-image: url(card_background.png); /* Add your front image here */
     background-size: 100%;/*Might need to add background position, background size here*/
 }
   .back {
     background-color: #8688a3;
-    background-image: url(imgs/card_backing.avif);
+    background-image: url(card_backing.avif);
     transform: rotateY(180deg); /* This keeps the image on the back of the card.  Remove it to see the difference.*/
     padding-top: 10px;
     /* Add your back picture here */
